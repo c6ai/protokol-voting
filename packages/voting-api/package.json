@@ -48,10 +48,10 @@
 		"@protokol/voting-crypto": "workspace:packages/voting-crypto",
 		"@protokol/voting-transactions": "workspace:packages/voting-transactions",
 		"better-sqlite3": "^7.4.3",
-		"joi": "^17.4.2",
+		"joi": "^18.2.1",
 		"latest-version": "^5.1.0",
 		"reflect-metadata": "^0.1.13",
-		"typeorm": "^0.2.36"
+		"typeorm": "^1.0.0"
 	},
 	"devDependencies": {
 		"@arkecosystem/core-database": "^3.0.0",
